@@ -150,19 +150,3 @@ python publish_codex.py replace-chapter `
 替换会锁定页面中的主正文 ProseMirror，不会误写人物设定、故事梗概等辅助编辑框；只有最终确认后的番茄接口业务成功才算已提交，自动保存响应不能冒充替换成功。Agent 完成后还应只读重开该章，将线上标题和正文与本地文件逐字核对。本地源文件保留不动。新建、发布和替换都严格按完整书名隔离，不能操作用户明确排除的其他作品。
 
 ---
-
-## 交流与支持 💬
-
-如果在自动化发文途中遇到了平台规则更新或环境报错，亦或者想要交流 AI 写小说的最新干货技巧，欢迎加入我们的**专属讨论阵地**：
-👉 **[点击链接加入群聊【AI交流群】](https://qm.qq.com/q/YBb6naAOcM)**
-
-如果这个超神自动化工具真正帮您解放了双手，帮您顺利度过了新手期并拿到了全勤和首秀打赏，欢迎请作者喝一杯防猝死的冰美式！您的所有充电和支持，都是本脚本持续对抗番茄防线更新的最强核动力！☕️🔋
-
-<div align="center">
-  <img src="https://anta.obs.cn-south-1.myhuaweicloud.com/IMG_0897.JPG" width="250" height="auto" style="margin-right: 20px" alt="微信赞赏码">
-  <img src="https://anta.obs.cn-south-1.myhuaweicloud.com/IMG_0896.JPG" width="250" height="auto" alt="其它打赏码">
-</div>
-
----
-
-**⚠️ 免责声明**：本脚本纯属技术交流与自动化接口研究。因平台规则随时可能更新，请时刻留意 UI 变动。不要用作恶意批量发布垃圾内容。
